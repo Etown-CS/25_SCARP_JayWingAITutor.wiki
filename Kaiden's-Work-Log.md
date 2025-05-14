@@ -1,4 +1,8 @@
-# 5/14/25
+# Kaiden's Work Log
+
+***
+
+## 5/14/25
 
 * Able to run both JayWing and the AI Tutor locally on both computers
 * Almost completely finished watching through the video on RAG in Lang Chain
