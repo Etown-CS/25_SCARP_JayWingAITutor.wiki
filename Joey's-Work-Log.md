@@ -4,4 +4,8 @@
 * Watched about half an hour of the RAG video and took notes.
 
 ***
+# 5/15/2025
+* Planned database modifications necessary to store vectors. This required deep research into vector storage methods.
+* Tried to install pgvector but ran into too many issues.
+* Modified database based on current capabilities.
 
