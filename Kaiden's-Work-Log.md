@@ -11,3 +11,13 @@
 * Met virtually with Dr. Wang to discuss some specifics - going to focus on cleaning up the UI on the AI Tutor app and formatting it similarly to JayWing to make implementation easier when we do eventually put the tutor into JayWing
 
 ***
+
+## 5/15/25
+
+* Worked mainly on the Proctor page UI and tried to format it similarly to JayWing's Class Management page
+  1. Created the class management UI, which currently takes an input for the class name and adds it to the database and the skeleton for the other JayWing components are visible but not yet implemented
+  2. Created the Enrollment UI that takes input from the classes in database as well as a student name to add them to the class (skeleton for other JayWing components also visible)
+  3. Started work on trying to make a verification step that makes sure class does not already exist before adding a new one to the database
+* Finished Mockup designs for Class Management and AI Tutor pages for JayWing
+* Issue- since all of AJ's UI is in html, cannot use same system as JayWing to display the Class and User lists (php)
+* Issue- I am able to add courses into the database and they show up in terminal, but not in the dropdown bar for courses
