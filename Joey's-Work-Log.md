@@ -12,5 +12,6 @@
 * Start planning changes needed to chunk and embed files
 
 ***
+# 5/16/2025
 **Goal:** Get chunks and embeddings stored in the new database
 
