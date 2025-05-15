@@ -9,4 +9,8 @@
 * Tried to install pgvector but ran into too many issues.
 * Modified database based on current capabilities.
 * Modified all SQL queries in AJ's application to work with new database.
+* Start planning changes needed to chunk and embed files
+
+***
+**Goal:** Get chunks and embeddings stored in the new database
 
