@@ -1,5 +1,3 @@
-# Kaiden's Work Log
-
 ***
 
 ## 5/14/25
@@ -21,3 +19,13 @@
 * Finished Mockup designs for Class Management and AI Tutor pages for JayWing
 * Issue- since all of AJ's UI is in html, cannot use same system as JayWing to display the Class and User lists (php)
 * Issue- I am able to add courses into the database and they show up in terminal, but not in the dropdown bar for courses
+
+***
+
+## 5/16/25
+
+* Tried to troubleshoot through issues with dropdowns
+* Created the Proctor Notes UI that has a dropdown for courses and a place to upload notes
+  1. Dropdown still not filling with courses
+  2. Upload file tab is still a work in progress but does open up pop-up to take multiple file inputs and seems to be working well
+* Mostly working on comparing different AI Chatbots and Tutors UI as well as figuring out what would be beneficial to put into our application, created some mockups as well using this research
