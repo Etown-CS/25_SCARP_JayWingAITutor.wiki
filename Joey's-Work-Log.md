@@ -9,9 +9,14 @@
 * Tried to install pgvector but ran into too many issues.
 * Modified database based on current capabilities.
 * Modified all SQL queries in AJ's application to work with new database.
-* Start planning changes needed to chunk and embed files
+* Start planning changes needed to chunk and embed files.
 
 ***
 # 5/16/2025
 **Goal:** Get chunks and embeddings stored in the new database
+* Started by trying to cleanup the way text is parsed from pdfs to remove the abundance of whitespace and unimportant characters which will waste tokens. This led me to discover an issue where files are not always properly deleted from their corresponding bucket upon removal. I have not had a chance to look into this further but I added it to the issues tab.
+* Researched pinecone and built a smaller scale test application in Google Colab to get familiar with the API. This is especially helpful since Kaiden is currently modifying the UI, which is blocking me from testing the full functionality of the application. I also did some experimenting with metadata and feel confident in my ability implement Pinecone and LangChain into the final application.
+* Made Pinecone and LangChain data modifications in AJ's application so that I could test it without Kaiden's UI changes ready. I got it to chunk documents, embed them, and then send the vectors to the Pinecone database. I had to do the upsert in batches to get around Pinecone's 4mb upsert setting. Once I had it working, I moved all the changes to the new application. This needs tested in the new app once UI changes are completed. 
+* Helped Kaiden fix a bug preventing drop downs from querying the database.
+* Started planning how to use the vector database from the student side.
 
