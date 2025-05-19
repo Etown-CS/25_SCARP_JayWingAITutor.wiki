@@ -29,3 +29,11 @@
   1. Dropdown still not filling with courses
   2. Upload file tab is still a work in progress but does open up pop-up to take multiple file inputs and seems to be working well
 * Mostly working on comparing different AI Chatbots and Tutors UI as well as figuring out what would be beneficial to put into our application, created some mockups as well using this research
+
+***
+
+## 5/19/25
+
+* Filled out information for SCARP interview
+* Presented information on research - implement draft design but maybe not able to do Related Section, Saved Chats, or Sorts/Filters
+* Worked mostly on updating UI on Student Page - started work on the skeleton of the page (sidebar, message area, etc.) and tried to work on making the text input area increase in size with the text input but ran into some issues
