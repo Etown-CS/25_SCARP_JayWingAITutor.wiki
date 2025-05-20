@@ -47,3 +47,9 @@
   2. Was able to get the textarea to work similarly to other AI models where it will expand to fit text user is typing
   3. Still working on getting the chat window and sidebar to have independent scrollbars of one another, I think I am on the right track just need to continue playing around with it
   4. Reformatted the listed courses in the sidebar to have a similar format to JayWing and will be able to work more smoothly with php when we start work on it
+
+***
+
+## 5/21/25
+
+* TODO: make chat window cover the entire area it can, put course list underneath filters and search, not as a child structure
