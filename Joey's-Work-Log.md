@@ -20,3 +20,10 @@
 * Helped Kaiden fix a bug preventing drop downs from querying the database.
 * Started planning how to use the vector database from the student side.
 
+***
+# 5/19/2025
+**Goal:** Research and begin implementing the second half of the RAG pipeline
+* Started by filling out the OMC survey.
+* Watched more of the RAG video as a form of research on the second half of the RAG pipeline.
+* After thinking about our discussion of how to return the source of the information that the AI outputs, I modified the way that files are chunked and embedded. Now when the files are parsed, instead of concatenating them into one large string, they are put into a dictionary with the file title as the key and contents as value. Then each value in that dict is chunked to keep files separate. The key of that dict is also passed as metadata to the vector database to allow easy retrieval when giving context. This is not a perfect solution for giving context, but it should work temporarily since it was a quick code.
+* Brainstormed ways of efficiently handling chat history. Needs to balance minimizing token usage while keeping context. 
