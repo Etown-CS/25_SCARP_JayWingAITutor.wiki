@@ -37,3 +37,13 @@
 * Filled out information for SCARP interview
 * Presented information on research - implement draft design but maybe not able to do Related Section, Saved Chats, or Sorts/Filters
 * Worked mostly on updating UI on Student Page - started work on the skeleton of the page (sidebar, message area, etc.) and tried to work on making the text input area increase in size with the text input but ran into some issues
+
+***
+
+## 5/20/25
+
+* Continuing work on Student Page UI
+  1. Finally figured out a solution to the UI not taking up the whole page
+  2. Was able to get the textarea to work similarly to other AI models where it will expand to fit text user is typing
+  3. Still working on getting the chat window and sidebar to have independent scrollbars of one another, I think I am on the right track just need to continue playing around with it
+  4. Reformatted the listed courses in the sidebar to have a similar format to JayWing and will be able to work more smoothly with php when we start work on it
