@@ -29,5 +29,8 @@
 * Brainstormed ways of efficiently handling chat history. Needs to balance minimizing token usage while keeping context. I started implementing an in-memory storage system. Will finish this tomorrow.
 
 ***
-# 5/19/2025
-* Continued working on the in-memory storage system
+# 5/20/2025
+* Finished working on in-memory storage system.
+* Finished the RAG pipeline on AJ's side (easier for testing). With the session storage, context from previous questions is working properly, and, through metadata, I am able to output the names of the files used. I am going to look into a way to fetch these exact files from the bucket and offer an option for students to download the file.
+* Looked into trimming based on token count. I performed a lot of testing on different values (chat history length, chunks retrieved, chunk size) and I managed to cut roughly 1000 tokens from the average response. This naturally starts lower with the first few questions, but once the history is filled total token amounts (prompt + completion) typically sit between 2400 and 2900.
+* Started planning database changes to store chats
