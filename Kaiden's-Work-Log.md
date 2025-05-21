@@ -52,4 +52,10 @@
 
 ## 5/21/25
 
-* TODO: make chat window cover the entire area it can, put course list underneath filters and search, not as a child structure
+* Finished skeleton of Student Page UI
+  1. Was able to make the chat window cover the whole screen and added adjustable padding so when users on smaller devices will have less padding and can see chats better
+  2. Made the two scroll bars completely independent of one another and added one into the user input that way if the response is VERY long they can scroll through it
+  3. Made Sort button bigger than Filter button (envisioning filter to have the full discipline name but when clicked shows course code, ie "Computer Science" as "CS")
+  4. Toggle for sidebar now functional, can click to hide the sidebar and give the user more room to interact with the AI Tutor (especially helpful on smaller screens)
+  5. Set text input area to be the same size as the chat space
+* TODO: Need to populate sidebar with list of student courses, make each student course a clickable element that will open up the corresponding chat window, and have chats function
