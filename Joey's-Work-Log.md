@@ -34,3 +34,10 @@
 * Finished the RAG pipeline on AJ's side (easier for testing). With the session storage, context from previous questions is working properly, and, through metadata, I am able to output the names of the files used. I am going to look into a way to fetch these exact files from the bucket and offer an option for students to download the file.
 * Looked into trimming based on token count. I performed a lot of testing on different values (chat history length, chunks retrieved, chunk size) and I managed to cut roughly 1000 tokens from the average response. This naturally starts lower with the first few questions, but once the history is filled total token amounts (prompt + completion) typically sit between 2400 and 2900.
 * Started planning database changes to store chats
+
+***
+# 5/21/2025
+* Did a lot of testing and bug fixing on the new UI. With the changes we made to the database last week, there were still a few bugs to be fixed. I also helped Kaiden work out a few issues he was having with the proctor page.
+* Modified the proctor page so that only files for the currently selected course displayed.
+* Streamlined the upload process to no longer require a "Train Model" button. Made it so the delete button deleted from both Pinecone and the buckets.
+* Added a download option for professors so that they can download files that they have previously uploaded to the site. This was mainly done as a test for when we try to provide sources for an AI response in the future. 
