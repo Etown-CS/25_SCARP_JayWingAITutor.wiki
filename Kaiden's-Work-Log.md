@@ -58,4 +58,18 @@
   3. Made Sort button bigger than Filter button (envisioning filter to have the full discipline name but when clicked shows course code, ie "Computer Science" as "CS")
   4. Toggle for sidebar now functional, can click to hide the sidebar and give the user more room to interact with the AI Tutor (especially helpful on smaller screens)
   5. Set text input area to be the same size as the chat space
-* TODO: Need to populate sidebar with list of student courses, make each student course a clickable element that will open up the corresponding chat window, and have chats function
+
+***
+
+## 5/22/25
+
+* Talking out potential solutions to using php vs just javascript for the application
+* Now using updated database which is working on both computers
+* Was able to populate the chat sidebar with the courses from the database
+* Worked on framework for how to set up messages area similarly to chat sidebar
+
+***
+
+## 5/23/25
+
+* 
