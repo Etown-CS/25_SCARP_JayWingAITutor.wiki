@@ -72,9 +72,23 @@
 
 ## 5/23/25
 
-* Added JavaScript to have chats open at the bottom (TODO: add a disappearing button that will allow user to jump to bottom of screen, possibly with a smooth animation?)
+* Added JavaScript to have chats open at the bottom
 * Finished Git Tutorial
 * Had a discussion with Joey about backend and frontend implementation
   1. We are planning on converting the python files in AI Tutor to only be working in the backend
   2. We will move the frontend elements of AI Tutor located in the python files into a different file
   3. This will allow us to use PHP in AI Tutor which will make implementing the application into JayWing much easier
+
+***
+
+* TODO: query for chat sidebar
+  1. name of course for link to chat
+  2. timestamps of last chat (to determine which one comes up first)
+  3. userId (to make sure they are a student enrolled in that class)
+  4. (TBD) questions and answers or just most recent question
+  5. (TBD) course code (to populate filters)
+* TODO: query for main chat window
+  1. questions and answers
+* TODO: once I get timestamps and course codes for chats, make dropdowns functional
+* TODO: implement search bar from tutors page on JayWing to filter through course names
+* TODO: fill in list of courses and enrollments in proctor page with PHP
