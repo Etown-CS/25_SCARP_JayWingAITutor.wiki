@@ -72,4 +72,5 @@
 
 ## 5/23/25
 
-* 
+* Added Javascript to have chats open at the bottom (TODO: add a disappearing button that will allow user to jump to bottom of screen, possibly with a smooth animation?)
+* Working through Git Tutorial (most of the work done so far has been to take php and put into javascript, however node.js will mean repurposing this code so I thought it would be best to wait on further implementation for a little bit)
