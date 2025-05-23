@@ -17,7 +17,7 @@
   2. Created the Enrollment UI that takes input from the classes in database as well as a student name to add them to the class (skeleton for other JayWing components also visible)
   3. Started work on trying to make a verification step that makes sure class does not already exist before adding a new one to the database
 * Finished Mockup designs for Class Management and AI Tutor pages for JayWing
-* Issue- since all of AJ's UI is in html, cannot use same system as JayWing to display the Class and User lists (php)
+* Issue- since all of AJ's UI is in html, cannot use same system as JayWing to display the Class and User lists (PHP)
 * Issue- I am able to add courses into the database and they show up in terminal, but not in the dropdown bar for courses
 
 ***
@@ -46,7 +46,7 @@
   1. Finally figured out a solution to the UI not taking up the whole page
   2. Was able to get the textarea to work similarly to other AI models where it will expand to fit text user is typing
   3. Still working on getting the chat window and sidebar to have independent scrollbars of one another, I think I am on the right track just need to continue playing around with it
-  4. Reformatted the listed courses in the sidebar to have a similar format to JayWing and will be able to work more smoothly with php when we start work on it
+  4. Reformatted the listed courses in the sidebar to have a similar format to JayWing and will be able to work more smoothly with PHP when we start work on it
 
 ***
 
@@ -63,7 +63,7 @@
 
 ## 5/22/25
 
-* Talking out potential solutions to using php vs just javascript for the application
+* Talking out potential solutions to using PHP vs just JavaScript for the application
 * Now using updated database which is working on both computers
 * Was able to populate the chat sidebar with the courses from the database
 * Worked on framework for how to set up messages area similarly to chat sidebar
@@ -72,5 +72,9 @@
 
 ## 5/23/25
 
-* Added Javascript to have chats open at the bottom (TODO: add a disappearing button that will allow user to jump to bottom of screen, possibly with a smooth animation?)
-* Working through Git Tutorial (most of the work done so far has been to take php and put into javascript, however node.js will mean repurposing this code so I thought it would be best to wait on further implementation for a little bit)
+* Added JavaScript to have chats open at the bottom (TODO: add a disappearing button that will allow user to jump to bottom of screen, possibly with a smooth animation?)
+* Working through Git Tutorial
+* Had a discussion with Joey about backend and frontend implementation
+  1. We are planning on converting the python files in AI Tutor to only be working in the backend
+  2. We will move the frontend elements of AI Tutor located in the python files into a different file
+  3. This will allow us to use PHP in AI Tutor which will make implementing the application into JayWing much easier
