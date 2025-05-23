@@ -73,7 +73,7 @@
 ## 5/23/25
 
 * Added JavaScript to have chats open at the bottom (TODO: add a disappearing button that will allow user to jump to bottom of screen, possibly with a smooth animation?)
-* Working through Git Tutorial
+* Finished Git Tutorial
 * Had a discussion with Joey about backend and frontend implementation
   1. We are planning on converting the python files in AI Tutor to only be working in the backend
   2. We will move the frontend elements of AI Tutor located in the python files into a different file
