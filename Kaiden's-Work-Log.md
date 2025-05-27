@@ -81,6 +81,17 @@
 
 ***
 
+## 5/27/25
+
+* Worked on the switch to a fully PHP frontend and Python backend
+  1. Removed frontend code from Python
+  2. Created database configuration, connection, and a session handler
+* Updated the login system
+  1. Created login and signup PHP files that create users
+* Worked on student.php
+
+***
+
 * TODO: query for chat sidebar
   1. name of course for link to chat
   2. timestamps of last chat (to determine which one comes up first)
