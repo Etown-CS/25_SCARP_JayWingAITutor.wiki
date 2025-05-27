@@ -49,8 +49,18 @@
 * Helped Kaiden work through a couple issues he was having with the database. We also discussed the issue of php a little further. We didn't realize that php and Flask were not super compatible, so we discussed ways around php for now and how we planned to switch the application to php when we move into JayWing. With our discussion all together at the end of the day, now we'll be moving to Node.js. This is probably something I will start on tomorrow.
 
 ***
-# 5/22/2025
+# 5/23/2025
 **Goal:** Get a plan for moving forward with PHP
 * Researched Node.js. Installed the software and worked on implementing it into a separate branch. This was before the slack message providing us with another option.
 * Created another branch to go with the first option of moving forward provided by Dr. Wang requiring conversion of the AI tutor into a REST API.
 * After a lot of work converting the PostgreSQL database to a MySQL database to make it the same as JayWing, and making changes to the backend, I have the login working so that it uses a php file frontend through XAMPP and makes calls to app.py.
+
+***
+# 5/27/2025
+* Worked on moving the login code to php rather than using the route in app.py. This turned out to be a larger change than I initially anticipated. Kaiden and I worked on this together. Once we got the login working, we had to modify all the api calls to receive session information as well. This is good though because this is how it will work when we integrate with JayWing.
+* I got proctor.php fully working once again. This includes all modifications to the SQL database, vector database, and document storage. Everything appears to be working but I would like to do a little more testing tomorrow just to make sure.
+* Goal for tomorrow: Make sure things are working with student.php or at least get it to the state it was in as of Thursday last week to ensure Kaiden can work on it.
+
+***
+# 5/28/2025
+* **Goal:** Get student.php working or at least ready for Kaiden to work on it. Also finish testing proctor.php
