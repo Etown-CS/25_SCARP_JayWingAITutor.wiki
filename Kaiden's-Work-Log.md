@@ -92,6 +92,16 @@
 
 ***
 
+## 5/28/25
+
+* Continued work on student.php but ran into some issues:
+  1. Tried to figure out how exactly we want the user to interact with the chat system (clicking course name generates a new chat every time, one single chat, how many messages to display, etc.)
+  2. Tried to make the code work using the current database, but we ultimately concluded it would be best to remove the chat table and directly connect user_courses and messages
+  3. Most of the work today in student.php was scrapped due to these needed changes which is unfortunate but a needed fix
+* Modified structure of files, login.php and signup.php are now inside of an api folder which will be used to store more backend utility scripts (formatted more similarly to JayWing for ease of implementation)
+
+***
+
 * TODO: query for chat sidebar
   1. name of course for link to chat
   2. timestamps of last chat (to determine which one comes up first)
