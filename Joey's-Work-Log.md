@@ -63,4 +63,10 @@
 
 ***
 # 5/28/2025
-* **Goal:** Get student.php working or at least ready for Kaiden to work on it. Also finish testing proctor.php
+* I helped Kaiden fix some of the queries in the student page. In doing so I got the side bar to populate with all of the courses for the user. Currently, it's only sorted by most recently interacted with, but we intend to add more sorting options in the future. We also display the most recently asked question under the course name to act kind of like a description.
+* Made more database changes. We decided it would be easier if each student could only have one chat with each course. We tried to allow for multiple at first but this just got too complicated with the way we were doing it and it appeared like we would be easily able to our original goal with a simpler database. I'm working on modifying the code on the student side to reflect this. Proctor side was unaffected.
+* Goal for tomorrow: Get student side UI finished and start allowing for chat usage
+
+***
+# 5/28/2025
+**Goal:** Student side working
