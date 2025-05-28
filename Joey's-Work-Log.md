@@ -68,5 +68,5 @@
 * Goal for tomorrow: Get student side UI finished and start allowing for chat usage
 
 ***
-# 5/28/2025
+# 5/29/2025
 **Goal:** Student side working
