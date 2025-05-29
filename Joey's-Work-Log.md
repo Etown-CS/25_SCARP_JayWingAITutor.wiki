@@ -70,3 +70,6 @@
 ***
 # 5/29/2025
 **Goal:** Student side working
+* Worked on allowing for questions to be sent and properly routing them to the Flask application. I got it to where the tutor responses are sent back to the front end and the database is being updated to include all the relevant information. Kaiden is working on making it properly populate the screen.
+* Fixed a bug where files were being duplicated equal to the number of files uploaded with that file. So if I uploaded 9 files, each file was uploaded 9 times. With this, I discovered a few other bugs that needed fixing. Kaiden and I worked together to get the student page mostly functioning with a few more additions needing to be made.
+* Got the search bar working within the student page
