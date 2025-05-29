@@ -102,6 +102,14 @@
 
 ***
 
+## 5/29/25
+
+* Reformatted student.php back to how it was (some of the changes we made previously messed up the formatting)
+* Got the filters working
+* Was able to get chats between user and ai to display with proper formatting other than scroll functionality
+
+***
+
 * TODO: query for chat sidebar
   1. name of course for link to chat
   2. timestamps of last chat (to determine which one comes up first)
