@@ -73,3 +73,11 @@
 * Worked on allowing for questions to be sent and properly routing them to the Flask application. I got it to where the tutor responses are sent back to the front end and the database is being updated to include all the relevant information. Kaiden is working on making it properly populate the screen.
 * Fixed a bug where files were being duplicated equal to the number of files uploaded with that file. So if I uploaded 9 files, each file was uploaded 9 times. With this, I discovered a few other bugs that needed fixing. Kaiden and I worked together to get the student page mostly functioning with a few more additions needing to be made.
 * Got the search bar working within the student page
+
+***
+# 5/30/2025
+* Fixed a bug where download links were no longer working. This revealed an issue with the way we were storing file paths in the database so I also fixed that issue.
+* I decided to wipe my database and test the project end-to-end to see if any bugs jumped out to me. Things worked pretty well but I did encounter a few bugs that I'll be working out
+* The first bug was an issue where the vector database would return the wrong files for a student question. This was a simple fix. I just had the wrong embedding model selected. 
+* Fixing this made me think about how we would get documents for a question like "That confuses me. Can you elaborate more?" I decided to study the similarity scores and I created a threshold that filters out irrelevant chunks. If no chunks meet the threshold, it uses the source from the previous question if there is one.
+* Added a loading screen that appears when a professor uploads documents. This is to show that the site is still processing information and to prevent further interactions which may interfere with the process. Added a similar typing animation that appears when the AI tutor is creating a response.
