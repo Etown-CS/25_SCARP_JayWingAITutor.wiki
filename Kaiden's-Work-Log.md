@@ -111,6 +111,8 @@
 
 ***
 
-## TODO
+## 5/30/25
 
-* Parse through returned sources and add links to download the files
+* Source links working with both PHP and JavaScript
+* Streamlined link naming convention so the link always displays sort before chatId
+* 
