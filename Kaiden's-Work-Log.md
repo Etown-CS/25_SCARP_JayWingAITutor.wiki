@@ -113,6 +113,6 @@
 
 ## 5/30/25
 
-* Source links working with both PHP and JavaScript
+* PHP and JavaScript messages now identical (sources links included)
 * Streamlined link naming convention so the link always displays sort before chatId
-* 
+* Fixed some small UI issues (scrollbars messing up alignment, courses in sidebar not collapsing with change in screen size, )
