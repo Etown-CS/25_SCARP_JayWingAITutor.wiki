@@ -106,18 +106,11 @@
 
 * Reformatted student.php back to how it was (some of the changes we made previously messed up the formatting)
 * Got the filters working
-* Was able to get chats between user and ai to display with proper formatting other than scroll functionality
+* Was able to get chats between user and ai to display with proper formatting
+* Got the source links to work with the JavaScript, going to work on implementing the PHP tomorrow
 
 ***
 
-* TODO: query for chat sidebar
-  1. name of course for link to chat
-  2. timestamps of last chat (to determine which one comes up first)
-  3. userId (to make sure they are a student enrolled in that class)
-  4. (TBD) questions and answers or just most recent question
-  5. (TBD) course code (to populate filters)
-* TODO: query for main chat window
-  1. questions and answers
-* TODO: once I get timestamps and course codes for chats, make dropdowns functional
-* TODO: implement search bar from tutors page on JayWing to filter through course names
-* TODO: fill in list of courses and enrollments in proctor page with PHP
+## TODO
+
+* Parse through returned sources and add links to download the files
