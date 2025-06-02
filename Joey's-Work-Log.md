@@ -81,3 +81,40 @@
 * The first bug was an issue where the vector database would return the wrong files for a student question. This was a simple fix. I just had the wrong embedding model selected. 
 * Fixing this made me think about how we would get documents for a question like "That confuses me. Can you elaborate more?" I decided to study the similarity scores and I created a threshold that filters out irrelevant chunks. If no chunks meet the threshold, it uses the source from the previous question if there is one.
 * Added a loading screen that appears when a professor uploads documents. This is to show that the site is still processing information and to prevent further interactions which may interfere with the process. Added a similar typing animation that appears when the AI tutor is creating a response.
+
+***
+# 6/2/2025
+## Meeting Notes
+* Modify initial prompt to give html output, and be more interactive
+	* Add an options panel on the right side that allows students to tailor responses
+	* Add buttons at the bottom of each answer from the AI that allows the user to get examples, deeper explanations, or other things --> Automatically types out a question
+	* Add folders or archived
+* Tutor name
+* Modify proctor page to appear more like a dashboard
+* Fix README
+* Read paper
+* Modify database to include
+
+Meeting TODOs (for this week and possibly next week):<br>
+(TOP PRIORITY)
+- [x] Create branches for myself and Kaiden based off backend-conversion
+- [x] Create branch based off current main
+- [x] Push backend-conversion branch to main
+- [x] Update README and any subsequent files like requirements.txt and initializeTables.py (main)
+- [ ] Read paper in Slack before next Monday
+
+(MID PRIORITY)
+- [x] Update initial prompt to output html formatted responses
+- [ ] Add a folder or archive system
+- [ ] Add a right-side hamburger settings menu
+
+(EXTRA TIME)
+- [ ] Add course code filtering availability in the database
+- [ ] Update search feature to allow for minor typos
+- [ ] Brainstorm tutor names
+- [ ] Update the initial "Select a chat screen"
+## Daily Work Notes
+* Created a new branch to store changes made before the backend conversion just in case. Pushed the changes from our current branch to main. Created two new branches for the features Kaiden and I are working on: proctor-modifications and student-modifications.
+* Updated README and subsequent files like requirements.txt and initializeTables.py that need fixing. Created a test environment to make sure that the requirements.txt was updated. Created a createProctor.py script that updates the given user to a proctor.
+* Updated the initial prompt so that the AI outputs html. Updated where we display this to actually process the html rather than showing raw tags.
+* Updated the user_courses table in the database to include the "archived" column which tells if a course is archived for a student.
