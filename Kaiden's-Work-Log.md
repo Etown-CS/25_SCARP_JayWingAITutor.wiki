@@ -116,3 +116,15 @@
 * PHP and JavaScript messages now identical (sources links included)
 * Streamlined link naming convention so the link always displays sort before chatId
 * Fixed some small UI issues (scrollbars messing up alignment, courses in sidebar not collapsing with change in screen size, )
+
+***
+
+## 6/2/25
+
+* Met with Dr. Wang to discuss current state of project
+  1. Update proctor page UI to have an admin layout with a sidebar to select courses which would then have the information attached to it
+  2. Add personality to AI Tutor and look into making responses more tailored to students
+  3. Archive/Folder Management system for classes on student page
+  4. Other small changes to student page
+  5. Read paper on Harvard AI Tutor
+* Working on proctor page UI
