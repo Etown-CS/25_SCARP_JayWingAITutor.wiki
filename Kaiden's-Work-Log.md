@@ -128,3 +128,11 @@
   4. Other small changes to student page
   5. Read paper on Harvard AI Tutor
 * Working on proctor page UI
+
+***
+
+## 6/3/25
+
+* Continued work on proctor page UI
+  1. Created sidebar with 4 buttons
+  2. Worked on moving over JayWing UI into each display linked with these buttons
