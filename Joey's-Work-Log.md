@@ -118,3 +118,9 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Updated README and subsequent files like requirements.txt and initializeTables.py that need fixing. Created a test environment to make sure that the requirements.txt was updated. Created a createProctor.py script that updates the given user to a proctor.
 * Updated the initial prompt so that the AI outputs html. Updated where we display this to actually process the html rather than showing raw tags.
 * Updated the user_courses table in the database to include the "archived" column which tells if a course is archived for a student.
+
+***
+# 6/3/2025
+* Finally got archive button appearing on hover. Ran into some css conflicts that were giving some confusing results at first. Added functionality to the buttons so that they would modify the database and make the course disappear from the list.
+* Added an "Archived" button at the bottom of the left side panel. Clicking this causes a modal to appear which displays all archived courses. Each one has a restore button which removes the archived status repopulating them in the side bar.
+* Started reading and taking notes on the CS50 AI Tutor Paper.
