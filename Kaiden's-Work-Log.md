@@ -136,3 +136,16 @@
 * Continued work on proctor page UI
   1. Created sidebar with 4 buttons
   2. Worked on moving over JayWing UI into each display linked with these buttons
+
+***
+
+## 6/4/25
+
+* Worked mostly inside the Enrollments section
+  1. Formatted tables to display
+  2. Fixed formatting on the custom dropdowns and got them to match bootstraps dropdowns as closely as possible
+  3. Made some improvements to the custom dropdowns (search area clears and scrolls back to top when dropdown is closed)
+* Also did some work in the Classes section
+  1. Formatted tables to display
+  2. Course Code and Descriptions now fully working with database
+* TODO: finish Edit buttons
