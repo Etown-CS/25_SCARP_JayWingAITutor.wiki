@@ -124,3 +124,10 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Finally got archive button appearing on hover. Ran into some css conflicts that were giving some confusing results at first. Added functionality to the buttons so that they would modify the database and make the course disappear from the list.
 * Added an "Archived" button at the bottom of the left side panel. Clicking this causes a modal to appear which displays all archived courses. Each one has a restore button which removes the archived status repopulating them in the side bar.
 * Started reading and taking notes on the CS50 AI Tutor Paper.
+
+***
+# 6/4/2025
+* Worked on getting another sidebar to display, this time on the right side of the screen. This took quite a long time for me to figure out because I was misunderstanding some of the things that Kaiden had built which were resulting in confusing results for me.
+* Briefly studied edstem to try to get UI inspiration. That didn't really have what I was looking for so I searched around for some other sources to find inspiration.
+* With a little bit of inspiration, I got all the initial elements I could think of populating in the sidebar. These include a hamburger for opening/collapsing, a sidebar title, a response length form, an interest entry form, a save button, and an archive button. I also set it up so that when the options pane is opened before a chat is selected, most of these elements do not appear and instead a message saying "Select a chat for options" appears.
+* Added two columns to the user_courses table to hold the contents of the chat settings. Updated the Flask API to use this information in the initial prompt. I was about to start working on making the options sidebar when my XAMPP crashed like it does occasionally. This time the usual fix that I do for this did not work though. As a result I had to uninstall and reinstall XAMPP.
