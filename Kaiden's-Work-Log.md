@@ -148,4 +148,20 @@
 * Also did some work in the Classes section
   1. Formatted tables to display
   2. Course Code and Descriptions now fully working with database
-* TODO: finish Edit buttons
+
+***
+
+## 6/5/25
+
+* Manage Classes and Manage Enrollments sections are now both fully complete for AI Tutor
+  1. Edit and Delete buttons working
+  2. Modals working with custom dropdown buttons
+  3. Custom dropdown button formatting and functionality streamlined and complete
+* Worked on getting proctor related files to have more consistent comments and formatting
+* Read over article
+
+***
+
+## 6/6/25
+
+* TODO: Work on Proctor Notes Section
