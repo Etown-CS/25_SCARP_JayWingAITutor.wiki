@@ -105,8 +105,9 @@ Meeting TODOs (for this week and possibly next week):<br>
 
 (MID PRIORITY)
 - [x] Update initial prompt to output html formatted responses
-- [ ] Add a folder or archive system
-- [ ] Add a right-side hamburger settings menu
+- [x] Add a folder or archive system
+- [x] Add a right-side hamburger settings menu
+- [ ] Add instant prompt buttons under each AI answer
 
 (EXTRA TIME)
 - [ ] Add course code filtering availability in the database
@@ -133,3 +134,14 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Added two columns to the user_courses table to hold the contents of the chat settings. Updated the Flask API to use this information in the initial prompt. 
 * Ran into a major issue with my XAMPP that forced me to uninstall and reinstall it, but I did manage to get it working again.
 * Got the settings tab to properly update the database. I almost got it to pull from the database properly but I'll need to finish this tomorrow.
+
+***
+# 6/5/2025
+* Got settings properly pulling from the database
+* Ran some settings tests --> took notes to discuss at next meeting - detailed explanation of results can be found in a comment [here](https://github.com/orgs/Etown-CS/projects/4/views/1?pane=issue&itemId=113485426&issue=Etown-CS%7CJayWingAITutor%7C28)
+* Set up buttons under AI responses. Feedback buttons properly store information in the database and allow users to leave a comment about why they left the response they did.
+* Started working on "explain" and "examples" buttons. This will need to be finished tomorrow.
+
+***
+# 6/6/2025
+**Goal:** Finish reading and taking notes on paper - Finish working on explain button.
