@@ -101,13 +101,13 @@ Meeting TODOs (for this week and possibly next week):<br>
 - [x] Create branch based off current main
 - [x] Push backend-conversion branch to main
 - [x] Update README and any subsequent files like requirements.txt and initializeTables.py (main)
-- [ ] Read paper in Slack before next Monday
+- [x] Read paper in Slack before next Monday
 
 (MID PRIORITY)
 - [x] Update initial prompt to output html formatted responses
 - [x] Add a folder or archive system
 - [x] Add a right-side hamburger settings menu
-- [ ] Add instant prompt buttons under each AI answer
+- [x] Add instant prompt buttons under each AI answer
 
 (EXTRA TIME)
 - [ ] Add course code filtering availability in the database
@@ -145,3 +145,6 @@ Meeting TODOs (for this week and possibly next week):<br>
 ***
 # 6/6/2025
 **Goal:** Finish reading and taking notes on paper - Finish working on explain button.
+* Spent the first half of the day reading and taking notes on the paper provided. I then gave the paper to ChatGPT and asked it to perform deep research to find me related works. This provided me with a LOT of other sources. I got some interesting findings from skimming over these. I will certainly have a lot to talk about during the meeting on Monday.
+* Got both the "explain" and "examples" buttons working. I believe I tested and checked for all weird cases where someone would continually press one of these buttons. For example if someone pressed the explain button twice, it would just explain the original question twice rather than explaining the explanation.
+* Did slight prompt engineering but more work will need done here to test/perfect these prompts. This gave me the idea for a new button: simplify. I implemented and created a prompt for this button as well.
