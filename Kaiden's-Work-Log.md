@@ -164,4 +164,8 @@
 
 ## 6/6/25
 
-* TODO: Work on Proctor Notes Section
+* Proctor notes section implemented
+* Looking into different ways to fill the dashboard section of Class Management
+  1. Could combine profile and class management pages together
+  2. Could display data about AI Tutor or in general
+  3. Some sort of teacher TODO list
