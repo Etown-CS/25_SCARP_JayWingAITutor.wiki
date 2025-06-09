@@ -166,6 +166,7 @@
 
 * Proctor notes section implemented
 * Looking into different ways to fill the dashboard section of Class Management
-  1. Could combine profile and class management pages together
-  2. Could display data about AI Tutor or in general
-  3. Some sort of teacher TODO list
+* TODO: Filters
+  1. Manage Classes - Class Name (searchbar), Course Code (searchbar), Description (n/a)
+  2. Manage Enrollments - Class Name (searchbar dropdown), User (searchbar dropdown), Role (dropdown)
+  3. Manage Proctor Notes - File type (and add delete all button)
