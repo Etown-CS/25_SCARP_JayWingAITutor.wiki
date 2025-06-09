@@ -110,9 +110,8 @@ Meeting TODOs (for this week and possibly next week):<br>
 - [x] Add instant prompt buttons under each AI answer
 
 (EXTRA TIME)
-- [ ] Add course code filtering availability in the database
-- [ ] Update search feature to allow for minor typos
-- [ ] Brainstorm tutor names
+- [x] Update search feature to allow for minor typos
+- [x] Brainstorm tutor names
 - [ ] Update the initial "Select a chat screen"
 ## Daily Work Notes
 * Created a new branch to store changes made before the backend conversion just in case. Pushed the changes from our current branch to main. Created two new branches for the features Kaiden and I are working on: proctor-modifications and student-modifications.
@@ -148,3 +147,19 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Spent the first half of the day reading and taking notes on the paper provided. I then gave the paper to ChatGPT and asked it to perform deep research to find me related works. This provided me with a LOT of other sources. I got some interesting findings from skimming over these. I will certainly have a lot to talk about during the meeting on Monday.
 * Got both the "explain" and "examples" buttons working. I believe I tested and checked for all weird cases where someone would continually press one of these buttons. For example if someone pressed the explain button twice, it would just explain the original question twice rather than explaining the explanation.
 * Did slight prompt engineering but more work will need done here to test/perfect these prompts. This gave me the idea for a new button: simplify. I implemented and created a prompt for this button as well.
+
+***
+# 6/9/2025
+* Created a submit button as an alternative to pressing enter within the textbox.
+* Looked into various searching algorithms commonly used for search bars. Improved the search algorithm to use Levenshtein Distance, which allows for minor typos. 
+* Added course code filtering on the student page. Will need tested under Kaiden's proctor side, but I did some direct database modifications to add course codes to existing courses. It seemed to populate and filter properly, so it should work with Kaiden's proctor page as long as the course code can be set.
+* Read [this article](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/prompt-engineering?tabs=chat) on prompt engineering (this was referenced in the paper we read)
+* Fixed some small errors that popped up before a chat is selected.
+* Completed pull request
+* I started looking through Kaiden's changes. Here are some of the things I found to work on:
+- [ ] Dashboard (adding word clouds, filtering, some way to view response feedback)
+- [ ] A way to handle course codes like "CS/EGR222"
+- [ ] A couple of small errors that pop up when something is not defined. This don't appear to break any functionality but still should be fixed
+- [ ] Aria-hidden warnings on modal open/close
+- [x] "Fuzzy" search bars
+* Updated the search bars and fixed a few other small errors
