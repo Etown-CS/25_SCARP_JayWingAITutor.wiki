@@ -166,7 +166,19 @@
 
 * Proctor notes section implemented
 * Looking into different ways to fill the dashboard section of Class Management
-* TODO: Filters
-  1. Manage Classes - Class Name (searchbar), Course Code (searchbar), Description (n/a)
-  2. Manage Enrollments - Class Name (searchbar dropdown), User (searchbar dropdown), Role (dropdown)
-  3. Manage Proctor Notes - File type (and add delete all button)
+
+***
+
+## 6/9/25
+
+* Proctor Page fully implemented
+* Had a discussion about the article and future steps
+  1. Mostly working on testing/debugging this week
+
+***
+
+## 6/10/25
+
+* Fixed some small issues lost in commits/merges
+* Class and Enrollment Management pages now only display the classes and enrollments that the professor is a part of and a professor cannot remove themselves from their own course, only by having a joint professor remove them or by deleting the class itself
+* These pages also display who created the course
