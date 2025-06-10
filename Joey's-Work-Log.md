@@ -159,7 +159,14 @@ Meeting TODOs (for this week and possibly next week):<br>
 * I started looking through Kaiden's changes. Here are some of the things I found to work on:
 - [ ] Dashboard (adding word clouds, filtering, some way to view response feedback)
 - [ ] A way to handle course codes like "CS/EGR222"
-- [ ] A couple of small errors that pop up when something is not defined. This don't appear to break any functionality but still should be fixed
+- [ ] A couple of small errors that pop up when something is not defined. These don't appear to break any functionality but still should be fixed
 - [ ] Aria-hidden warnings on modal open/close
 - [x] "Fuzzy" search bars
 * Updated the search bars and fixed a few other small errors
+
+***
+# 6/9/2025
+* Found an issue where filepath was not being stored in the new proctor side. This also led me to realize that with now having the ability to update the names of courses, we had to be able to update the filepaths of courses in the google cloud and the namespaces in Pinecone. 
+* I looked into how to go about modifying folder names in google clouds and namespace names in Pinecone. It's impossible to change namespace names without copying all the files into a new namespace, so we will have to depend on the original filepath stored in the database to keep things consistent. Kaiden brought up a good point that if you renamed course "Algorithms" to "CS II" and then created a new "Algorithms", the "CS II" and "Algorithms" would link to the same folder. To avoid this, we are adding the course ID to the filepath. This will also allow professors to have their own versions of courses. So for example Professor Reddig and Dr. Wang can both have their own CS I course with their own course files included.
+* Kaiden and I spent a lot of time working through how professors would identify classes with the same name. This is an issue when professor 1 enrolls professor 2 in a class that professor 2 has already created. There needs to be a way for professor 2 to differentiate these classes. We added a little subtitle on all the dropdowns that says who created the class.
+* I tried to clean up the backend locations where we do these things. This is taking a while.
