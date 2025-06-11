@@ -165,8 +165,17 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Updated the search bars and fixed a few other small errors
 
 ***
-# 6/9/2025
+# 6/10/2025
 * Found an issue where filepath was not being stored in the new proctor side. This also led me to realize that with now having the ability to update the names of courses, we had to be able to update the filepaths of courses in the google cloud and the namespaces in Pinecone. 
 * I looked into how to go about modifying folder names in google clouds and namespace names in Pinecone. It's impossible to change namespace names without copying all the files into a new namespace, so we will have to depend on the original filepath stored in the database to keep things consistent. Kaiden brought up a good point that if you renamed course "Algorithms" to "CS II" and then created a new "Algorithms", the "CS II" and "Algorithms" would link to the same folder. To avoid this, we are adding the course ID to the filepath. This will also allow professors to have their own versions of courses. So for example Professor Reddig and Dr. Wang can both have their own CS I course with their own course files included.
 * Kaiden and I spent a lot of time working through how professors would identify classes with the same name. This is an issue when professor 1 enrolls professor 2 in a class that professor 2 has already created. There needs to be a way for professor 2 to differentiate these classes. We added a little subtitle on all the dropdowns that says who created the class.
 * I tried to clean up the backend locations where we do these things. This is taking a while.
+
+***
+# 6/11/2025
+* Finished up a delete all functionality that deletes all files for a class in the document and vector databases when a course is deleted.
+* Worked on making sure professors can only create a singular class of name and course code. There's no reason a professor should have multiple CS1 classes. Even if they are teaching more than one, it still makes the most sense to only have one and enroll all their students into that one. I also added a check that prevents users from being enrolled multiple times.
+* My sister is a project management lead at a company called [Freshy](https://freshysites.com/team/). I FaceTimed her and showed her the site to get feedback/recommendations. While demoing, I found some more important bugs that need fixed like another issue with the filepaths.
+* Fixed issue with displaying files on the proctor side. 
+* Because of our recent changes to the way filepath was being stored, I had to fix the way we retrieved sources and downloaded them.
+* Helped Kaiden fix a weird issue where a variable was undefined for him but defined for me in the same location. This was preventing him from messaging the AI, but we found a fix that works for us both.
