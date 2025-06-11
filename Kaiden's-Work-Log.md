@@ -182,3 +182,10 @@
 * Fixed some small issues lost in commits/merges
 * Class and Enrollment Management pages now only display the classes and enrollments that the professor is a part of and a professor cannot remove themselves from their own course, only by having a joint professor remove them or by deleting the class itself
 * These pages also display who created the course
+* Spent time talking with Joey about some possible issues and workarounds with how the database works with courses - are they unique, formatting of course codes, how can a professor(s) interact with a course(s), filepath naming to distinguish between courses with same name
+
+***
+
+## 6/11/25
+
+* 
