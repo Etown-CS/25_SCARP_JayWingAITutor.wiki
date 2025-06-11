@@ -188,4 +188,7 @@
 
 ## 6/11/25
 
-* 
+* Fixed some issues with what elements were being displayed in dropdowns
+* Created a banner that displays to show the users messages when creating, modifying, and deleting courses and enrollments
+* Added a loading screen for deleting courses
+* Forcing format of course codes and providing feedback and example of correct course codes
