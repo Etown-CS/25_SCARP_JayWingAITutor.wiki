@@ -179,3 +179,13 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Fixed issue with displaying files on the proctor side. 
 * Because of our recent changes to the way filepath was being stored, I had to fix the way we retrieved sources and downloaded them.
 * Helped Kaiden fix a weird issue where a variable was undefined for him but defined for me in the same location. This was preventing him from messaging the AI, but we found a fix that works for us both.
+
+***
+# 6/12/2025
+* Fixed an issue with the dropdowns on the proctor page
+* Wiped my database and ran through the entire website once more. I found a few bugs, but nothing major. Fixed preset prompt buttons. Made a check that prevented further questions being asked if one was already being generated.
+* Started brainstorming some ideas for the dashboard. After brainstorming, I began populating the dashboard with a prototype version
+* Researched carousel formatting and found a version that I felt fit my goal pretty well. I did implement one but work still needs done with it.
+
+***
+# 6/13/2025
