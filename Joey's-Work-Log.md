@@ -189,3 +189,5 @@ Meeting TODOs (for this week and possibly next week):<br>
 
 ***
 # 6/13/2025
+* Continued working on dashboard. Got dropdowns populating and updating based on selection. Got search option working. Added defaults to date selection and created a date validation function (end cannot be before start, neither date later than today)
+* Created a flask endpoint that generates a word cloud. Created a dynamic SQL query to get questions or answers based on the users request. Created functions that clean up the results of that query by removing punctuation, removing stop words, cleaning up white space, and lemmatizing. I got the dashboard to display the word cloud. I also added a little animation to show that the word cloud is generating. I'm running into a bug where the shimmer animation does not play on subsequent function calls. It only works on the first and I don't know why.
