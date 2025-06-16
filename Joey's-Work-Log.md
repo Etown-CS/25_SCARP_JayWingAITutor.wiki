@@ -191,3 +191,10 @@ Meeting TODOs (for this week and possibly next week):<br>
 # 6/13/2025
 * Continued working on dashboard. Got dropdowns populating and updating based on selection. Got search option working. Added defaults to date selection and created a date validation function (end cannot be before start, neither date later than today)
 * Created a flask endpoint that generates a word cloud. Created a dynamic SQL query to get questions or answers based on the users request. Created functions that clean up the results of that query by removing punctuation, removing stop words, cleaning up white space, and lemmatizing. I got the dashboard to display the word cloud. I also added a little animation to show that the word cloud is generating. I'm running into a bug where the shimmer animation does not play on subsequent function calls. It only works on the first and I don't know why.
+* Briefly showed Alex and Aaron the website. Upon demoing, I found an issue that prevented the addition of new enrollments. This will be the first thing I work on Monday.
+
+***
+# 6/16/2025
+* Fixed a bug with course creation and deletion
+* Fixed shimmer bug
+* Built SQL queries needed for carousel statistics on the dashboard and the php backend route. I got the carousel displaying desired statistics. I had some issues with getting it to keep the data after rotating but I found a fix. I looked into a way to hide certain stats that just don't make sense with certain filters (like most active class when filtering to a specific class). I'm still struggling with this. I can hide the element but then there is a hole in carousel. 
