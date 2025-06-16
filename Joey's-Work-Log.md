@@ -197,4 +197,5 @@ Meeting TODOs (for this week and possibly next week):<br>
 # 6/16/2025
 * Fixed a bug with course creation and deletion
 * Fixed shimmer bug
-* Built SQL queries needed for carousel statistics on the dashboard and the php backend route. I got the carousel displaying desired statistics. I had some issues with getting it to keep the data after rotating but I found a fix. I looked into a way to hide certain stats that just don't make sense with certain filters (like most active class when filtering to a specific class). I'm still struggling with this. I can hide the element but then there is a hole in carousel. 
+* Built SQL queries needed for carousel statistics on the dashboard and the php backend route. I got the carousel displaying desired statistics. I had some issues with getting it to keep the data after rotating but I found a fix. I looked into a way to hide certain stats that just don't make sense with certain filters (like most active class when filtering to a specific class). I'm still struggling with this. I can hide the element but then there is a hole in carousel.
+* Also found a bug where start date can be submitted without end date and an error occurs.
