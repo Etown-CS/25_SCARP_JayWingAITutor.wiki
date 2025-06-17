@@ -199,3 +199,9 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Fixed shimmer bug
 * Built SQL queries needed for carousel statistics on the dashboard and the php backend route. I got the carousel displaying desired statistics. I had some issues with getting it to keep the data after rotating but I found a fix. I looked into a way to hide certain stats that just don't make sense with certain filters (like most active class when filtering to a specific class). I'm still struggling with this. I can hide the element but then there is a hole in carousel.
 * Also found a bug where start date can be submitted without end date and an error occurs.
+
+***
+# 6/16/2025
+* Brainstormed alternatives to removing "Most active course" and other filter dependent cards in the dashboard carousel. Added a most active hour alternative to the most active date when a singular day is selected. Added alternatives to "Most active course" --> "Most active user" and "Average message length"
+* Created a modal that displays feedback from students for professors to view. Created some additional feedback messages that are extra long to test the layout with more information.
+* Started looking into ways we could implement few-shot prompting to improve our AI. I AI generated some test interactions based on the initial prompt. This will need to be revised later but I wanted to run some experiments on few shot prompting. I tried removing some of the initial prompt hoping it would be implied by the test messages but the first message did not use any html formatting at all. So I must have removed too much. Will continue experimenting tomorrow.
