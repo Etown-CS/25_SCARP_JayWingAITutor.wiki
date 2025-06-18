@@ -157,9 +157,9 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Fixed some small errors that popped up before a chat is selected.
 * Completed pull request
 * I started looking through Kaiden's changes. Here are some of the things I found to work on:
-- [ ] Dashboard (adding word clouds, filtering, some way to view response feedback)
+- [x] Dashboard (adding word clouds, filtering, some way to view response feedback)
 - [ ] A way to handle course codes like "CS/EGR222"
-- [ ] A couple of small errors that pop up when something is not defined. These don't appear to break any functionality but still should be fixed
+- [x] A couple of small errors that pop up when something is not defined. These don't appear to break any functionality but still should be fixed
 - [ ] Aria-hidden warnings on modal open/close
 - [x] "Fuzzy" search bars
 * Updated the search bars and fixed a few other small errors
@@ -201,7 +201,14 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Also found a bug where start date can be submitted without end date and an error occurs.
 
 ***
-# 6/16/2025
+# 6/17/2025
 * Brainstormed alternatives to removing "Most active course" and other filter dependent cards in the dashboard carousel. Added a most active hour alternative to the most active date when a singular day is selected. Added alternatives to "Most active course" --> "Most active user" and "Average message length"
 * Created a modal that displays feedback from students for professors to view. Created some additional feedback messages that are extra long to test the layout with more information.
 * Started looking into ways we could implement few-shot prompting to improve our AI. I AI generated some test interactions based on the initial prompt. This will need to be revised later but I wanted to run some experiments on few shot prompting. I tried removing some of the initial prompt hoping it would be implied by the test messages but the first message did not use any html formatting at all. So I must have removed too much. Will continue experimenting tomorrow.
+
+***
+# 6/18/2025
+* Added more content back to the initial prompt. This time I tried to place extra emphasis on certain instructions like not giving the answer and providing proper html formatting.
+* Ran extensive testing with new prompt and few shot prompting (basic setup). Results for tests can be found [here](https://github.com/orgs/Etown-CS/projects/4/views/1?pane=issue&itemId=115916500&issue=Etown-CS%7CJayWingAITutor%7C34)
+* Found a bug where when we ask a preset question, the generating tag never gets reset to false, preventing the user from ever asking a question again until they refresh. 
+* Did very extensive testing on few shot prompting (all results found in the link above). I think I have it in a good place, although I would like assistance trying to break it more. I'm still not convinced that we can't squeeze answers out of it.
