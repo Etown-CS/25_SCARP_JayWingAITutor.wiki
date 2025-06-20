@@ -212,3 +212,11 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Ran extensive testing with new prompt and few shot prompting (basic setup). Results for tests can be found [here](https://github.com/orgs/Etown-CS/projects/4/views/1?pane=issue&itemId=115916500&issue=Etown-CS%7CJayWingAITutor%7C34)
 * Found a bug where when we ask a preset question, the generating tag never gets reset to false, preventing the user from ever asking a question again until they refresh. 
 * Did very extensive testing on few shot prompting (all results found in the link above). I think I have it in a good place, although I would like assistance trying to break it more. I'm still not convinced that we can't squeeze answers out of it.
+
+***
+# 6/20/2025
+* Site wide testing. Found a place where I was hardcoding username - fixed. Found a bug that occurred when students were enrolled in two courses of the same name - I'm not sure if we should allow this? Found a bug where an error occurred when archiving a course without a chat selected on the student page - Fixed
+* Let my mother test the website. She's also a programmer that regularly performs thorough testing so she was able to give good ideas and recommend changes and fixes.
+* Worked through bugs found and recommendations made during testing. Removed duplicates from word cloud generation. All course codes in entire database appeared in filters (should only be ones the user is enrolled in) - fixed. Removed typo allowance on course codes (made it so very little filtering was actually possible with this search - now the codes and typed text must match exactly).
+* Added a clear button to the dashboard
+* Created a pull request with few shot prompting included
