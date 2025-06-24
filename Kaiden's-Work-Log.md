@@ -192,3 +192,15 @@
 * Created a banner that displays to show the users messages when creating, modifying, and deleting courses and enrollments
 * Added a loading screen for deleting courses
 * Forcing format of course codes and providing feedback and example of correct course codes
+
+***
+
+## 6/23/25
+
+* Met virtually with Dr. Wang to discuss plans for the next week
+  1. Implement Responsive Design - website can be used on different screen sizes easily
+  2. Work on Abstract for presentation
+  3. Other small bugs/issues from before (fix formatting of submit chat button, make clickable area larger for classes in sidebar)
+  4. Reach out to Joey to see if there are any other outstanding tasks for me to complete
+* Worked on organizing student files to be more readable and prep to work on responsive design
+* Started to work on responsive design on student side
