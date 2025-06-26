@@ -200,7 +200,29 @@
 * Met virtually with Dr. Wang to discuss plans for the next week
   1. Implement Responsive Design - website can be used on different screen sizes easily
   2. Work on Abstract for presentation
-  3. Other small bugs/issues from before (fix formatting of submit chat button, make clickable area larger for classes in sidebar)
+  3. Other small bugs/issues from before
   4. Reach out to Joey to see if there are any other outstanding tasks for me to complete
 * Worked on organizing student files to be more readable and prep to work on responsive design
 * Started to work on responsive design on student side
+
+***
+
+## 6/24/25
+
+* Student side responsive design implemented, when the screen size is labeled as medium or lower (less than 1024 pixels):
+  1. The Chat Window will be displayed by default as long as a chat is selected (if not the side bar is shown)
+  2. The Left and Right sidebars are always hidden by default and you can click their respective header buttons to have them cover the entire screen
+  3. Also made some adjustments to formatting and padding to improve UI experience
+* Swapped out the menu buttons for SVGs
+* Added a home button to the student and proctor pages so users can navigate the website easier
+* Moved the submit message button inside the textbox for formatting
+
+***
+
+## 6/25/25
+
+* Finish work on submit button
+* Changed student buttons all to use Font Awesome for streamlining
+* Got scrollbar to only appear in text area when it reaches max size
+* General bug fixes
+* Want to work on only triggering resize options once until it swaps between mobile and normal modes (this is why changing sorts/filters is having issues - it forces a page reload which will close all sidebars)
