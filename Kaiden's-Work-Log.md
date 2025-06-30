@@ -234,3 +234,9 @@
   1. Sidebar now formatted as a dropdown that can be shown by a button next to the header
   2. Class and Enrollment Tables are reformatted to be individual cards that label each of the data elements and work on a very narrow screen
 * More small bug fixes
+
+***
+
+## 6/30/25
+
+* 
