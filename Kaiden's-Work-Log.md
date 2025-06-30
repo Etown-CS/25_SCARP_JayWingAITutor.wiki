@@ -239,4 +239,10 @@
 
 ## 6/30/25
 
-* 
+* Various minor UI changes
+  1. Dropdown buttons used on roleOfClass selctions
+  2. AI Tutor renamed to JayBot
+  3. Padding adjustments
+  4. Course code tooltip modifications
+  5. Added a sticker of ETown Engineering and CS (sent email to Dean Atwood about getting a higher-res version)
+* Worked on symposium presentation
