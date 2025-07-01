@@ -228,3 +228,14 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Created a basic demo script that can be used when we present. I wanted to do this to make sure that we always have a working MVP from this point forward. This script is not only useful for demoing, it's also a good resource for testing that we did not break anything major. In creating this script, I ran through it and found a few little things I wanted to change. I made those changes and then created a demo branch. I also created a demo reset script that makes sure everything is ready for the demo. I ran through this script and the demo script once more on the demo branch just to make sure the changes I made did not break anything. Doing this I found some more bugs
 * Added more consistency to file upload and deletion. Still takes a very long time to upload (2 minutes+ for 19 files). File deletion is now more careful, so the file disappears after the actual deletion has occurred. This is slightly annoying when you want to delete lots of files at once, but it makes things more consistent.
 * Did more demo testing. Felt like every time I tested, I found a new error, fixed it, and a new one appeared. Currently trying to figure out why embedding scores are super low.
+
+***
+# 7/1/2025
+* Submitted abstract
+* Continued working on issue with embedding scores. I think for now this isn't really a fixable issue. It's just a fact that questions related to pictures within the professors course slides are going to be harder to retrieve even with a brief caption. In the future maybe we include query rewriting to get the best scores, but that does not seem like something we have time for before the demo. 
+* Ran through the demo a few more times fixing small bugs. Finally got through one with no issues. Length: 5 minutes 30 seconds. I will need to do more work to cut this length down.
+* Created a pipeline for the presentation.
+* Created a pull request with the fixes I made on the demo branch.
+* Worked on the presentation
+* Tried a new demo script that I thought would be shorter. The fastest I got it was 3 minutes 12 seconds. I was able to do this rather consistently
+* Practiced my slides of the presentation. First attempt was too long (7 minutes 12 seconds). I was able to cut this down to 6 minutes 15 seconds on the second attempt. I'd like to work on cutting another minute if possible.
