@@ -239,3 +239,8 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Worked on the presentation
 * Tried a new demo script that I thought would be shorter. The fastest I got it was 3 minutes 12 seconds. I was able to do this rather consistently
 * Practiced my slides of the presentation. First attempt was too long (7 minutes 12 seconds). I was able to cut this down to 6 minutes 15 seconds on the second attempt. I'd like to work on cutting another minute if possible.
+
+***
+# 7/2/2025
+* Worked on a custom stop words textbox on the dashboard. This revealed an issue in the order of which I was removing stop words and lemmatizing. I fixed this bug and completed the user customized stop words feature. I also resized the word cloud to format better with the filters filling the space.
+* Practiced presentation
