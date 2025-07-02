@@ -243,4 +243,8 @@ Meeting TODOs (for this week and possibly next week):<br>
 ***
 # 7/2/2025
 * Worked on a custom stop words textbox on the dashboard. This revealed an issue in the order of which I was removing stop words and lemmatizing. I fixed this bug and completed the user customized stop words feature. I also resized the word cloud to format better with the filters filling the space.
-* Practiced presentation
+* Practiced presentation/demo on my own
+* Ran through full presentation with Kaiden a few times. Our final time was 12 minutes and 30ish seconds. A little over but I think that's probably alright. It's quite possible that we'll go a little faster too when we're presenting.
+* In addition to polishing our presentation more, we also read up on the conference day information. I sent an email to Susan Mapp because it's recommended that oral presenters have their presentation remotely accessible for convenience. I wanted to confirm that it would be okay for us to simply plug a laptop in and present from there. That way we can demo our software.
+* Fixed a couple of small bugs on the dashboard with the clear button and the ways that data was being displayed.
+* Looked into how we can host the site a little bit
