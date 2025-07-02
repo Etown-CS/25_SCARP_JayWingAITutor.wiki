@@ -240,9 +240,27 @@
 ## 6/30/25
 
 * Various minor UI changes
-  1. Dropdown buttons used on roleOfClass selctions
+  1. Dropdown buttons used on roleOfClass selections
   2. AI Tutor renamed to JayBot
   3. Padding adjustments
   4. Course code tooltip modifications
   5. Added a sticker of ETown Engineering and CS (sent email to Dean Atwood about getting a higher-res version)
 * Worked on symposium presentation
+
+***
+
+## 7/1/25
+
+* Moved over work on presentation to new format modeled off of last years presentation
+* Filter dropdowns working with course codes containing two disciplines (CS/EGR222 will show up if CS or EGR is selected in the filter dropdown)
+* Continued work on presentation
+
+***
+
+## 7/2/25
+
+* Archival logic streamlined with design changes made to class chat links
+* Chat list sidebar now keeps the scrollbar in place when reloading the page so you can initially see the chat you have selected
+* Updated power point icon
+* Changed thumbs up/thumbs down buttons to black
+* More work and practice on presentation
