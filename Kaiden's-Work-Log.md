@@ -270,4 +270,4 @@
 ## 7/3/25
 
 * Added separation logic between different types of files in the proctor notes section
-* Working on implementing JSDOC into the proctor.js file
+* Added JSDoc styled comments into proctor.js and student.js
