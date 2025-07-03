@@ -264,3 +264,10 @@
 * Updated power point icon
 * Changed thumbs up/thumbs down buttons to black
 * More work and practice on presentation
+
+***
+
+## 7/3/25
+
+* Added separation logic between different types of files in the proctor notes section
+* Working on implementing JSDOC into the proctor.js file
