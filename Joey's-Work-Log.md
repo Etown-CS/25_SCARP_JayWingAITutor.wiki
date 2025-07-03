@@ -248,3 +248,9 @@ Meeting TODOs (for this week and possibly next week):<br>
 * In addition to polishing our presentation more, we also read up on the conference day information. I sent an email to Susan Mapp because it's recommended that oral presenters have their presentation remotely accessible for convenience. I wanted to confirm that it would be okay for us to simply plug a laptop in and present from there. That way we can demo our software.
 * Fixed a couple of small bugs on the dashboard with the clear button and the ways that data was being displayed.
 * Looked into how we can host the site a little bit
+
+***
+# 7/3/2025
+* Researched using other GPT models. Compared the price of our current model to the price of others. Took extensive notes which can be found [here](https://github.com/Etown-CS/JayWingAITutor/issues/39)
+* Helped Kaiden add documentation to some of the files starting with the python files. I then also updated README.md.
+* I completely reorganized our api folder which took heavy refactoring.
