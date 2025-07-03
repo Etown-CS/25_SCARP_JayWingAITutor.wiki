@@ -271,3 +271,7 @@
 
 * Added separation logic between different types of files in the proctor notes section
 * Added JSDoc styled comments into proctor.js and student.js
+
+***
+
+* TODO: update get_disciplines (bug where calling reloadFilterDropdowns does not show the course codes with two disciplines, need to update sql query in get_disciplines to match whats in the php)
