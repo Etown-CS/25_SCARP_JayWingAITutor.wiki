@@ -254,3 +254,9 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Researched using other GPT models. Compared the price of our current model to the price of others. Took extensive notes which can be found [here](https://github.com/Etown-CS/JayWingAITutor/issues/39)
 * Helped Kaiden add documentation to some of the files starting with the python files. I then also updated README.md.
 * I completely reorganized our api folder which took heavy refactoring.
+
+***
+# 7/7/2025
+* Read about half of the shared paper and took notes
+* After our meeting, I modified some of the slides in the presentation
+* Started working on JayWing integration - we felt like it made more sense to do this in the JayWing repo, so we created a branch in there. I worked on moving all of the API files over to that repo and I merged the databases to fit the requirements of both applications.
