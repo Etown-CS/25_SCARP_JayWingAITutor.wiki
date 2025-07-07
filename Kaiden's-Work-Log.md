@@ -274,4 +274,14 @@
 
 ***
 
-* TODO: update get_disciplines (bug where calling reloadFilterDropdowns does not show the course codes with two disciplines, need to update sql query in get_disciplines to match whats in the php)
+## 7/7/25
+
+* Fixed bug with get_disciplines where course codes with two disciplines were not displaying in dropdowns
+* Read article - both Joey and I agree adding a dropdown for students to input their level of mastery in a class would be useful but not on the top of our priority list
+* Talked with Dr. Wang about upcoming work:
+  1. Finish presentation and practice it with demo
+  2. Demo for high school students at cargo next Tuesday? (need to have server hosted, make sure notes work, demo for them)
+  3. Integrate into JayWing
+  4. Work on paper
+* Beginning work on integrating into JayWing
+  1. Work on class_management and api
