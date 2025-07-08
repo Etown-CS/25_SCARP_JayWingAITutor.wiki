@@ -260,3 +260,10 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Read about half of the shared paper and took notes
 * After our meeting, I modified some of the slides in the presentation
 * Started working on JayWing integration - we felt like it made more sense to do this in the JayWing repo, so we created a branch in there. I worked on moving all of the API files over to that repo and I merged the databases to fit the requirements of both applications.
+
+***
+# 7/8/2025
+* JayWing integration. Fixing bugs with navbar and footer on the student page. Modifying queries in our api to work with jaywing database and slowly get student page working in JayWing.
+* Did a little bit of prep for the practice presentation. Did the practice presentation
+* Made modifications to our presentation based on feedback from Dr. Li
+* Tried to get the flask application working but realized we need to complete all the setup stuff for the AI tutor. I ran into a few issues with this but got all the dependencies downloaded and eventually got the backend running.
