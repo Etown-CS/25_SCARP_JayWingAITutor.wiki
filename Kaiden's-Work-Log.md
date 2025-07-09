@@ -285,3 +285,14 @@
   4. Work on paper
 * Beginning work on integrating into JayWing
   1. Work on class_management and api
+
+## 7/8/25
+
+* More work with JayWing integration
+  1. Focused on class_management side and getting all of the PHP api files working
+  2. Also made some formatting modifications trying to get the headers and footers working properly
+* Presentation practice with Alex, Aaron, and Dr. Li
+
+## 7/9/25
+
+* 
