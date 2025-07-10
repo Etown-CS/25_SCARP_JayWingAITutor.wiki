@@ -263,7 +263,15 @@ Meeting TODOs (for this week and possibly next week):<br>
 
 ***
 # 7/8/2025
-* JayWing integration. Fixing bugs with navbar and footer on the student page. Modifying queries in our api to work with jaywing database and slowly get student page working in JayWing.
+* JayWing integration. Fixing bugs with navbar and footer on the JayBot page. Modifying queries in our api to work with jaywing database and slowly get student page working in JayWing.
 * Did a little bit of prep for the practice presentation. Did the practice presentation
 * Made modifications to our presentation based on feedback from Dr. Li
 * Tried to get the flask application working but realized we need to complete all the setup stuff for the AI tutor. I ran into a few issues with this but got all the dependencies downloaded and eventually got the backend running.
+
+***
+# 7/9/2025
+* JayWing integration. Finished integration of the student side. Updated the python backend to work inside JayWing.
+* Tested the work Kaiden was doing on the professor side. Fixed a few bugs there.
+* Started a little bit of work getting the paper set up.
+* Practiced presentation with Alex and Aaron once more to work out final kinks.
+* More work on the paper. I created an image to compare ChatGPT and JayBot similar to the one in the presentation. 
