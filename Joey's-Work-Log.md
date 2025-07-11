@@ -275,3 +275,13 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Started a little bit of work getting the paper set up.
 * Practiced presentation with Alex and Aaron once more to work out final kinks.
 * More work on the paper. I created an image to compare ChatGPT and JayBot similar to the one in the presentation. 
+
+***
+# 7/10/2025
+* Presentation Day
+
+***
+# 7/11/2025
+* Played around with the live site a little bit. Ran into some issues we couldn't solve so moved on
+* Alternated between working on the paper and the live site. Got to a point with the live site where I needed direction with the Flask app so I focused on the paper at the point.
+* Finished the related works section of the paper. I had to dig up some of the papers we looked at this semester and refresh myself with them.
