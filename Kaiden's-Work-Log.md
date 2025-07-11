@@ -286,6 +286,8 @@
 * Beginning work on integrating into JayWing
   1. Work on class_management and api
 
+***
+
 ## 7/8/25
 
 * More work with JayWing integration
@@ -293,6 +295,21 @@
   2. Also made some formatting modifications trying to get the headers and footers working properly
 * Presentation practice with Alex, Aaron, and Dr. Li
 
+***
+
 ## 7/9/25
+
+* More JayWing work
+* Also looking into paper formatting and what all we want to cover
+
+***
+
+## 7/10/25
+
+* Landmark Symposium Presentation- overall went really well and got some good feedback from the audience about questions/concerns
+
+***
+
+## 7/11/25
 
 * 
