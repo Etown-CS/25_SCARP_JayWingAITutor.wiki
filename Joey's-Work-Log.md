@@ -285,3 +285,9 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Played around with the live site a little bit. Ran into some issues we couldn't solve so moved on
 * Alternated between working on the paper and the live site. Got to a point with the live site where I needed direction with the Flask app so I focused on the paper at the point.
 * Finished the related works section of the paper. I had to dig up some of the papers we looked at this semester and refresh myself with them.
+
+***
+# 7/14/2025
+* Live site testing and bug fixing
+* Worked on paper. Finished related works section. Made a lot of progress on experiments. Created some charts for the experiments section.
+* Developed load testing script
