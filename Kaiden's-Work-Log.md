@@ -312,4 +312,5 @@
 
 ## 7/11/25
 
-* 
+* More JayWing work
+* Work on paper
