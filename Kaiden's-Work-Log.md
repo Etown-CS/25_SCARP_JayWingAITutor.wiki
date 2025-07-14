@@ -314,3 +314,18 @@
 
 * More JayWing work
 * Work on paper
+
+***
+
+## 7/14/25
+
+* Finished updates to messages and profile page
+* Small bug fixes
+* Started work on job board improvements
+* Made a google form for feedback for tomorrow's demo
+
+***
+
+## 7/15/25
+
+* Live demo at cargas
