@@ -291,3 +291,11 @@ Meeting TODOs (for this week and possibly next week):<br>
 * Live site testing and bug fixing
 * Worked on paper. Finished related works section. Made a lot of progress on experiments. Created some charts for the experiments section.
 * Developed load testing script
+
+***
+# 7/16/2025
+* Finished up the paper
+* Looked over feedback from demo
+* Wrote reflection
+
+# Have a great summer, Dr. Wang!
