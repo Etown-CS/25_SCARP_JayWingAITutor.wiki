@@ -328,4 +328,18 @@
 
 ## 7/15/25
 
-* Live demo at cargas
+* Live demo at cargas- overall went really well, going to look over the feedback tomorrow but it seems to have gone well and not broken at all
+
+***
+
+## 7/16/25
+
+* Finished SCARP reflection
+* Job board UI improvements
+* Small changes to profile
+* Calendar UI improvements
+* About Us and index updates
+* Looking through cargas feedback
+  1. Using the "examples" or "simplify" button can sometimes give answers
+  2. Too many follow up questions- if a user is actually stuck the AI just keeps asking more and more questions
+  3. Clearly stating an answer is wrong and pointing in the right direction
